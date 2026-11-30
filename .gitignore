@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+
+# Local forensic records and third-party decompiler output.
+docs/COMMAND_LOG_*.jsonl
+reverse/egrobot-apk-sources/
+reverse/SmartMowerPlusV3.0.7.ghidra-c.txt
+reverse/SmartMowerPlusV3.0.7.reset-function.ghidra-c.txt
+reverse/source-tree/src/fun_*.cpp

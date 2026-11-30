@@ -1,0 +1,43 @@
+# Conservative inferred API/function-name map
+# Addresses are from the assumed Flash base 0x08000000.
+# Confidence: medium or high only. These are labels, not declarations.
+
+# High-confidence mechanics
+080017c0 memory_clear_1024_bytes | medium | zeroes 1024 bytes at DAT_080017d8
+08002984 spi_write_1byte_schedule | medium | sets header bytes, configures a peripheral transaction
+080029f4 command_dispatch_area_schedule_a | medium | dispatches command values 1/7/11/13 and schedule-edit state
+080034a0 command_dispatch_area_schedule_b | medium | dispatches command values 1/7/11 and a 0-3 state
+0800bff8 set_state_flag_1 | high | writes one byte through DAT_0800c000
+0800f528 state_machine_step_1_to_5 | medium | advances a mode/state in 1-5 branches
+080109f4 spi_register_write_16bit | high | writes a register/index and value through an SPI-like peripheral
+08010a44 peripheral_control_enable_bit_0x40 | medium | sets/clears bit 0x40
+08010ae8 peripheral_register_config | medium | combines register configuration fields
+08010b24 peripheral_control_enable_bit_0x100 | medium | sets/clears bit 0x100
+080118a8 state_marker_write_0xe1 | high | writes byte 0xe1 at DAT_080118b0+4
+080118b4 state_marker_write_0xc3 | high | writes byte 0xc3 at DAT_080118bc+4
+08011718 peripheral_init_uart_spi_gpio | medium | initializes GPIO masks, peripheral structures, and SPI-like timing
+08011634 peripheral_clock_register_config | medium | configures a peripheral clock/baud-related register
+080109f4 motor_or_peripheral_register_write | medium | writes 16-bit register index/value pairs in repeated index ranges
+08010010 gpio_register_mask_set_clear_a | high | clears/sets a uint32 register mask
+08010030 gpio_register_mask_set_clear_b | high | clears/sets a uint32 register mask
+08010050 gpio_register_mask_set_clear_c | high | clears/sets a uint32 register mask
+
+# Reset/entry
+08006144 reset_handler_inferred | medium | reset vector target; contains command dispatch and state writes
+
+# Reverse-engineered API entry evidence
+080029f4 api_command_dispatch_schedule_a | medium | reset/peer call; dispatches values 1/7/11/13 and schedule-edit state
+080034a0 api_command_dispatch_schedule_b | medium | reset/peer call; dispatches values 1/7/11 and state 0-3
+08007530 api_command_dispatch_low_state | medium | dispatches 0x110 plus state bits 0/3/4
+080076fc api_command_dispatch_area_edit | medium | dispatches 0xb/0x7 and edits area/schedule state
+08007acc api_command_dispatch_group | medium | dispatches command/state group and writes state flag
+080109f4 api_spi_register_write | high | direct caller group of register/index/value writes
+
+# Unknown entry groups
+08000694 float32_math_helper | low
+080006a6 float32_math_helper | low
+080007d4 float32_math_helper | low
+08000b8c float64_or_fixed_point_helper | low
+08000be0 float64_or_fixed_point_helper | low
+
+# No API protocol markers were found in the Ghidra pseudo-C export.

@@ -147,7 +147,20 @@ The password is requested using hidden input. The tool displays a summary and
 requires typing `CONFIGURE` before it sends `SetWifi`. The mower AP may disappear
 before `SetWifiAck` is received; wait 30–60 seconds and check the router client list.
 
+On macOS, add `--password-from-keychain` to use the saved Wi-Fi password instead.
+
 Reserve the mower's new address in the router before adding it to Home Assistant.
+
+### Standalone mower status report
+
+To read the mower status without Home Assistant or any motion commands:
+
+```bash
+python3.12 tools/lyfco_report.py 192.168.1.176
+```
+
+Python 3.11 or newer is required. The host defaults to `192.168.1.176` and the
+TCP port defaults to `9600`.
 
 ## Entities and commands
 
@@ -210,6 +223,20 @@ button.
 - Check **Settings → System → Logs** for `lyfco_mower`.
 - For AP discovery, verify the computer has an address such as `192.168.4.2` and
   can ping `192.168.4.1`.
+
+## Specification
+
+- [docs/API_SPEC.md](docs/API_SPEC.md) - Local UDP/TCP protocol and API reference
+- [docs/PROTOCOL.md](docs/PROTOCOL.md) - Observed protocol notes and compatibility
+- [docs/FIRMWARE_UPDATER_ANALYSIS.md](docs/FIRMWARE_UPDATER_ANALYSIS.md) - Static analysis of the Windows firmware updater
+- [reverse/SmartMowerPlusV3.0.7.reset_dispatch.inferred.cpp](reverse/SmartMowerPlusV3.0.7.reset_dispatch.inferred.cpp) - Inferred reset-dispatch pseudo-source
+- [reverse/SmartMowerPlusV3.0.7.ghidra-c.txt](reverse/SmartMowerPlusV3.0.7.ghidra-c.txt) - Full 203-function Ghidra pseudo-C export
+- [reverse/source-tree/](reverse/source-tree/) - Generated 212-function pseudo-C source tree
+- [reverse/STM32_DRIVER_PIN_INFERENCE.md](reverse/STM32_DRIVER_PIN_INFERENCE.md) - Motor/driver/pin inference report
+- [reverse/SmartMowerPlusV3.0.7.function-index.txt](reverse/SmartMowerPlusV3.0.7.function-index.txt) - Function address/name index
+- [reverse/SmartMowerPlusV3.0.7.api-entry-name-map.txt](reverse/SmartMowerPlusV3.0.7.api-entry-name-map.txt) - Conservative matched API/function names
+- [reverse/egrobot-6.1.1-command-map.md](reverse/egrobot-6.1.1-command-map.md) - Decompiled EGRobot APK command map
+- [reverse/egrobot-6.1.1-command-map.md](reverse/egrobot-6.1.1-command-map.md) - EGRobot APK command and frame map
 
 ## License
 

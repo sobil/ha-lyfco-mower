@@ -261,12 +261,40 @@ def build_set_wifi(
     )
 
 
+def keychain_wifi_password(ssid: str) -> str:
+    """Read a saved macOS Wi-Fi password without displaying it."""
+    if platform.system() != "Darwin":
+        raise SetupError("Keychain password lookup requires macOS")
+    try:
+        result = subprocess.run(
+            [
+                "security",
+                "find-generic-password",
+                "-a",
+                ssid,
+                "-w",
+            ],
+            capture_output=True,
+            text=True,
+            check=True,
+            timeout=5,
+        )
+    except subprocess.CalledProcessError as error:
+        detail = (error.stderr or "").strip() or f"exit status {error.returncode}"
+        raise SetupError(
+            f"Could not read the Wi-Fi password from Keychain: {detail}"
+        ) from error
+    except OSError as error:
+        raise SetupError(f"Could not run Keychain lookup: {error}") from error
+    return result.stdout.removesuffix("\n")
+
+
 def configure(
     udp: socket.socket,
     fields: OrderedDict[str, str],
     args: argparse.Namespace,
 ) -> None:
-    """Interactively confirm and send SetWifi."""
+    """Confirm unless --yes is supplied, then send SetWifi."""
     detected_ssid, detected_bssid = windows_wifi_details()
     ap_ssid = args.ap_ssid or fields.get("ApId") or detected_ssid
     ap_bssid = args.ap_bssid or fields.get("Mac") or detected_bssid
@@ -278,8 +306,11 @@ def configure(
     if not (ap_ssid.startswith("MLinkAp_") or ap_ssid.startswith("MiotLinkAp_")):
         print(f"WARNING: the connected network does not look like a mower AP: {ap_ssid}")
     home_ssid = validate_text(args.ssid, "Wi-Fi SSID")
-    home_password = args.password
-    if home_password is None:
+    if args.password_from_keychain:
+        home_password = keychain_wifi_password(home_ssid)
+    elif args.password is not None:
+        home_password = args.password
+    else:
         home_password = getpass.getpass("Home Wi-Fi password: ")
     payload = build_set_wifi(
         fields,
@@ -296,9 +327,10 @@ def configure(
     print(f"  Password:   {'(empty)' if not home_password else '********'}")
     print("  Mode:       2 (connect to Wi-Fi)")
     print("\nThe mower AP may disappear while the mower connects.")
-    confirmation = input("Type CONFIGURE to continue: ").strip()
-    if confirmation != "CONFIGURE":
-        raise SetupError("Aborted; no Wi-Fi settings were sent")
+    if not args.yes:
+        confirmation = input("Type CONFIGURE to continue: ").strip()
+        if confirmation != "CONFIGURE":
+            raise SetupError("Aborted; no Wi-Fi settings were sent")
 
     drain_socket(udp)
     for attempt in range(1, 6):
@@ -306,8 +338,8 @@ def configure(
         send_request(udp, payload)
         response = wait_for(udp, "CodeName=SetWifiAck", timeout=1.5)
         if response is not None:
-            message, address = response
-            print(f"SetWifiAck from {address[0]}:{address[1]}: {message}")
+            _, address = response
+            print(f"SetWifiAck from {address[0]}:{address[1]}")
             print("The settings were accepted. Wait approximately 30–60 seconds.")
             return
     print(
@@ -361,9 +393,20 @@ def make_parser() -> argparse.ArgumentParser:
         "configure", help="Send home Wi-Fi settings after confirmation"
     )
     configure_parser.add_argument("--ssid", required=True, help="Home 2.4 GHz SSID")
-    configure_parser.add_argument(
+    password_options = configure_parser.add_mutually_exclusive_group()
+    password_options.add_argument(
         "--password",
         help="Wi-Fi password; omit for hidden input (recommended)",
+    )
+    password_options.add_argument(
+        "--password-from-keychain",
+        action="store_true",
+        help="Read the saved Wi-Fi password from macOS Keychain",
+    )
+    configure_parser.add_argument(
+        "--yes",
+        action="store_true",
+        help="Skip the interactive CONFIGURE confirmation",
     )
     configure_parser.add_argument("--ap-ssid", help="Mower AP SSID")
     configure_parser.add_argument("--ap-bssid", help="Mower AP BSSID/MAC")
