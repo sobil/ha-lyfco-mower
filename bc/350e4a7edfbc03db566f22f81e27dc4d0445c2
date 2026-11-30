@@ -1,0 +1,224 @@
+reverse/source-tree/docs/STATE_SELECTOR.md
+  s_25553acd1d98ab::t_8d5110d8e41282 1-28
+reverse/source-tree/docs/BUILD.md
+  s_25553acd1d98ab::t_375dca55e0ca74 5-8
+  s_25553acd1d98ab::t_18a1563dc8728c 1-4,9-26
+  s_25553acd1d98ab::t_2a6c0c46767c78 27-54
+reverse/ExportAllByAddress.java
+  s_25553acd1d98ab::t_f4f7509c702330 1-27
+tests/test_wifi_setup.py
+  s_25553acd1d98ab::t_0700696e2f6f58 35,70,76
+  s_25553acd1d98ab::t_70bd4ac464d49f 1-34,36-53,55-69,71-75,77-80
+  s_25553acd1d98ab::t_0f354463db67f4 54
+reverse/source-tree/docs/PROVENANCE.md
+  s_25553acd1d98ab::t_9886d1949fffd4 1-9
+tools/analyze_stm32_firmware.py
+  s_25553acd1d98ab::t_ee9c45efcb71ae 13-16,18,137-177,188-194,198-211
+  s_25553acd1d98ab::t_857c254a6e0cef 60-83,103-104
+  s_25553acd1d98ab::t_1eb3eeb489853b 1-12,17,19-59,84-102,105-136,178-187,195-197,212-224
+tools/connect-teke-s-macos.sh
+  s_25553acd1d98ab::t_88e74436beedf1 1-4,108-109,114,116,118-121,123-129,131-133,136-139,141-143
+  s_25553acd1d98ab::t_0f354463db67f4 5-21,45,47-48,72,78-88,90-103,105-106,110-113,115,117,122,130,134-135,140,144-145
+  s_25553acd1d98ab::t_dc3d6b07416c2a 22-44,46,89,104,107
+  s_25553acd1d98ab::t_f22c1f5bc2936f 49,71,73-77
+  s_25553acd1d98ab::t_3a84e3563a9670 50-70
+reverse/source-tree/scripts/compare_state_machine.py
+  s_25553acd1d98ab::t_77fc88e6a67a78 1-68
+tools/lyfco_report.py
+  s_25553acd1d98ab::t_45bb1886ba482a 2,10,37-87,89-93,95-103,109,111,120,135
+  s_25553acd1d98ab::t_e46f020a2d9882 131-133
+  s_25553acd1d98ab::t_c5ea10af09f9a1 88,121-122
+  s_25553acd1d98ab::t_9a54680e13e28e 1,3-9,11-36,94,104-108,110,112-119,123-130,134,136-144
+reverse/source-tree/CMakeLists.txt
+  s_25553acd1d98ab::t_1538cc32684e6e 14-19
+  s_25553acd1d98ab::t_9886d1949fffd4 1-8
+  s_25553acd1d98ab::t_d69baf0cb42b1a 9-13
+reverse/source-tree/src/wheel_mixer.cpp
+  s_25553acd1d98ab::t_29e5029b13968c 1-50
+reverse/source-tree/include/wheel_mixer.hpp
+  s_25553acd1d98ab::t_29e5029b13968c 1-27
+reverse/source-tree/include/firmware_functions.hpp
+  s_25553acd1d98ab::t_18a1563dc8728c 2-198
+  s_25553acd1d98ab::t_9ea3bbb9f21ead 1
+reverse/source-tree/tests/wheel_mixer_test.cpp
+  s_25553acd1d98ab::t_81b5265c47ef4b 1-26
+reverse/source-tree/docs/FUNCTION_INDEX.md
+  s_25553acd1d98ab::t_9886d1949fffd4 1,3-214
+  s_25553acd1d98ab::t_18a1563dc8728c 2
+reverse/ExportCallGraph.java
+  s_25553acd1d98ab::t_02a86d32af6ab9 1-59
+tools/lyfco_wifi_setup.py
+  s_25553acd1d98ab::t_70bd4ac464d49f 283-286
+  s_25553acd1d98ab::t_3a84e3563a9670 280
+  s_25553acd1d98ab::t_eebcfaf33bd968 277-279
+  s_25553acd1d98ab::t_521dc1693c8333 281-282
+  s_25553acd1d98ab::t_fc431d29d1f54a 287-289
+  s_25553acd1d98ab::t_618da0a69db97f 264-276,290-291,297,309-313,330-333,341-342,396-397,401-410
+reverse/SmartMowerPlusV3.0.7.api-entry-name-map.txt
+  s_25553acd1d98ab::t_070a015b016753 1-17,24-43
+  s_25553acd1d98ab::t_11741bd5390b18 18-23
+docs/API_SPEC.md
+  s_25553acd1d98ab::t_17887c6d5b9f9e 290-296
+  s_25553acd1d98ab::t_f1fe344c1d38db 37,42,46,48,57,59,64,77,79,87,90,97,99,125,127,131,133,152,154,164,167,234-244,246-277,302-317,322,324,335,337,365,367,375,377,391,393,406,408,430,432,444,446,473,487,501,506
+  s_25553acd1d98ab::t_9a880a167c2678 283-289
+  s_25553acd1d98ab::t_f529284081986f 278-282
+  s_25553acd1d98ab::t_864645583b86a2 207-233
+  s_25553acd1d98ab::t_312d583223971e 197-200,245
+  s_25553acd1d98ab::t_5b08f5de4884b2 104,138,178,188-196,201-206,417
+  s_25553acd1d98ab::t_e9b96a47cc0726 297-301
+  s_25553acd1d98ab::t_232fe2b0c168f9 34-36
+  s_25553acd1d98ab::t_14ad86010470e8 38-41
+  s_25553acd1d98ab::t_f7c369e19d3407 43-45
+  s_25553acd1d98ab::t_3e0b0a79d233f1 47
+  s_25553acd1d98ab::t_44e67180db46b1 49-51,54-56
+  s_25553acd1d98ab::t_305de9d756e801 58
+  s_25553acd1d98ab::t_1fe6f30fc59f3b 60-63
+  s_25553acd1d98ab::t_9fa07ea7f55422 65-67,74-76
+  s_25553acd1d98ab::t_97672b10d12a76 78
+  s_25553acd1d98ab::t_5aa666176de265 80-82,84-86
+  s_25553acd1d98ab::t_d998964c7f124f 88-89
+  s_25553acd1d98ab::t_85fced420bfca9 91-96
+  s_25553acd1d98ab::t_c0e8ab5a027e01 98
+  s_25553acd1d98ab::t_7a9eae7e6fc449 100-103
+  s_25553acd1d98ab::t_6cd1888f16306a 105-107,122-124
+  s_25553acd1d98ab::t_a3430996440bb5 126
+  s_25553acd1d98ab::t_e4bd32ee909df7 128-130
+  s_25553acd1d98ab::t_3bbd3b63d3bb2e 132
+  s_25553acd1d98ab::t_acda401f336267 134-137
+  s_25553acd1d98ab::t_b85dd1de25c9ee 139-141,149-151
+  s_25553acd1d98ab::t_18f544a85916ce 153
+  s_25553acd1d98ab::t_4740ffccad7db8 155-157,161-163
+  s_25553acd1d98ab::t_38c9b4016f2a91 165-166
+  s_25553acd1d98ab::t_97096da2f76e90 168-170,175-177
+  s_25553acd1d98ab::t_4ce5e02c5fabf9 179-181,185-187
+  s_25553acd1d98ab::t_53e0edca9810ba 318-321
+  s_25553acd1d98ab::t_f073e8833bca5c 323
+  s_25553acd1d98ab::t_d28fbcc7b5da58 325-327,332-334
+  s_25553acd1d98ab::t_df9ae84801c08a 336
+  s_25553acd1d98ab::t_3b4790d622d6c7 338-340,362-364
+  s_25553acd1d98ab::t_b0e8a03d6fbdfe 366
+  s_25553acd1d98ab::t_18924bbb2560b0 368-370,372-374
+  s_25553acd1d98ab::t_c966d5546d25de 376
+  s_25553acd1d98ab::t_d66c3a45617bcc 378-380,388-390
+  s_25553acd1d98ab::t_ff797ea8308d3a 392
+  s_25553acd1d98ab::t_2518a004b0fbdf 394-396,403-405
+  s_25553acd1d98ab::t_a3a79ec97cd053 407
+  s_25553acd1d98ab::t_603683ad632dd8 409-411,414-416
+  s_25553acd1d98ab::t_6b3a6a5503445b 418-420,427-429
+  s_25553acd1d98ab::t_98c1078810f3c0 431
+  s_25553acd1d98ab::t_13db13948e1d6c 433-435,441-443
+  s_25553acd1d98ab::t_b4e2d877af8d16 445
+  s_25553acd1d98ab::t_860896b11b1df3 447-449,470-472
+  s_25553acd1d98ab::t_dbce9d2142a8fb 474-476,484-486
+  s_25553acd1d98ab::t_1691c502f693d5 488-490,498-500
+  s_25553acd1d98ab::t_872c8dd014a334 502-505
+  s_25553acd1d98ab::t_120f3e3a976542 507-509
+  s_25553acd1d98ab::t_cb52b4b76e6dc9 1-33,52-53,68-73,83,108-121,142-148,158-160,171-174,182-184,328-331,341-361,371,381-387,397-402,412-413,421-426,436-440,450-469,477-483,491-497,510
+docs/COMMAND_LOG_2026-11-30_BEFORE_2315.md
+  s_25553acd1d98ab::t_fae177c867f251 96-97,103-104
+  s_25553acd1d98ab::t_650c060c4c0564 1-16,18-95,98-102,105-156
+  s_25553acd1d98ab::t_375dca55e0ca74 17
+reverse/SmartMowerPlusV3.0.7.reset_dispatch.inferred.cpp
+  s_25553acd1d98ab::t_8cb3d3d13d4fa9 1-85
+tests/test_analyze_stm32_firmware.py
+  s_25553acd1d98ab::t_857c254a6e0cef 1-5,7-32,42-45
+  s_25553acd1d98ab::t_b7ac53b38faf3a 6,33-41
+reverse/SmartMowerPlusV3.0.7.callgraph.txt
+  s_25553acd1d98ab::t_4054ab6be4629f 1-144
+reverse/source-tree/docs/SYMBOL_COUNTS.md
+  s_25553acd1d98ab::t_9ea3bbb9f21ead 1-5
+reverse/source-tree/include/firmware_globals.hpp
+  s_25553acd1d98ab::t_9ea3bbb9f21ead 1
+  s_25553acd1d98ab::t_18a1563dc8728c 2-492
+reverse/source-tree/src/state_machine_inferred.cpp
+  s_25553acd1d98ab::t_1538cc32684e6e 1-22
+tests/test_lyfco_report.py
+  s_25553acd1d98ab::t_45bb1886ba482a 18-36
+  s_25553acd1d98ab::t_278dd4e0dec687 5,38-46,48
+  s_25553acd1d98ab::t_1d4b3219aded51 58,82
+  s_25553acd1d98ab::t_c5ea10af09f9a1 88
+  s_25553acd1d98ab::t_e46f020a2d9882 1-4,6-17,37,47,49-57,59-81,83-87,89-93
+docs/FIRMWARE_UPDATER_ANALYSIS.md
+  s_25553acd1d98ab::t_48f4a7a04864a6 292-294
+  s_25553acd1d98ab::t_312d583223971e 1-107,274-291,295-303
+  s_25553acd1d98ab::t_5ebb78b7fe1151 129,368-373,377,387,409-430
+  s_25553acd1d98ab::t_c3e54027c33c9e 381
+  s_25553acd1d98ab::t_17887c6d5b9f9e 174-211
+  s_25553acd1d98ab::t_786c5f7b035f45 383
+  s_25553acd1d98ab::t_f8c889efd5db16 304-344,431-444
+  s_25553acd1d98ab::t_f1a9811fbbd501 379
+  s_25553acd1d98ab::t_88c0de8b627f06 345-367
+  s_25553acd1d98ab::t_852660e1d051a0 386
+  s_25553acd1d98ab::t_d5dc28bdccb7af 388-408
+  s_25553acd1d98ab::t_8cf0c8ed0dc2f0 380
+  s_25553acd1d98ab::t_d03f614111a3a2 384-385
+  s_25553acd1d98ab::t_e533705ad83e65 378
+  s_25553acd1d98ab::t_e9b96a47cc0726 222-273
+  s_25553acd1d98ab::t_9a880a167c2678 143-173,212-221
+  s_25553acd1d98ab::t_07c745d15b3459 374-376
+  s_25553acd1d98ab::t_cda43999ba6745 382
+  s_25553acd1d98ab::t_2546ce48290ca6 108-110,126-128
+  s_25553acd1d98ab::t_b3b63a562e9a83 130-132,140-142
+  s_25553acd1d98ab::t_0e6e9aced6d73a 111-125,133-139
+reverse/SmartMowerPlusV3.0.7.function-index.txt
+  s_25553acd1d98ab::t_03423afe6d403e 65-168
+  s_25553acd1d98ab::t_93cbbd5bee0540 1-64,169-212
+reverse/source-tree/include/firmware_types.hpp
+  s_25553acd1d98ab::t_18a1563dc8728c 1-9
+reverse/STM32_DRIVER_PIN_INFERENCE.md
+  s_25553acd1d98ab::t_5b371abfbffe75 108-146,184-188
+  s_25553acd1d98ab::t_e66f9c25631194 189-204
+  s_25553acd1d98ab::t_11741bd5390b18 1-107,205-234
+  s_25553acd1d98ab::t_60517f7d5439e9 147-183
+.gitignore
+  s_25553acd1d98ab::t_375dca55e0ca74 1-9
+reverse/source-tree/README.md
+  s_25553acd1d98ab::t_18a1563dc8728c 1-6
+  s_25553acd1d98ab::t_8d5110d8e41282 8-12
+  s_25553acd1d98ab::t_29e5029b13968c 7,32-43
+  s_25553acd1d98ab::t_18ad6a55cbc8d4 13-31
+reverse/source-tree/tests/state_machine_inferred_test.cpp
+  s_25553acd1d98ab::t_1538cc32684e6e 1-17
+reverse/egrobot-6.1.1-command-map.md
+  s_25553acd1d98ab::t_8c9f568bcec2b8 100-124
+  s_25553acd1d98ab::t_d7e42c3ae3002b 1-76,125-204
+  s_25553acd1d98ab::t_f423e5cf6b85ab 77-99
+README.md
+  s_25553acd1d98ab::t_786c5f7b035f45 235
+  s_25553acd1d98ab::t_e46f020a2d9882 154-164
+  s_25553acd1d98ab::t_312d583223971e 231
+  s_25553acd1d98ab::t_cbefc24481683d 232
+  s_25553acd1d98ab::t_3498dc4d00c927 227-230,240
+  s_25553acd1d98ab::t_07c745d15b3459 233,236
+  s_25553acd1d98ab::t_e533705ad83e65 237
+  s_25553acd1d98ab::t_c6d865ec88e3e2 238
+  s_25553acd1d98ab::t_986e42c0edd5ea 239
+  s_25553acd1d98ab::t_70bd4ac464d49f 150-151
+  s_25553acd1d98ab::t_852660e1d051a0 234
+reverse/source-tree/include/state_machine_inferred.hpp
+  s_25553acd1d98ab::t_1538cc32684e6e 1-17
+reverse/source-tree/scripts/README.md
+  s_25553acd1d98ab::t_13db2848ea8d19 1-9
+reverse/ApplyInferredNames.java
+  s_25553acd1d98ab::t_b6fc8f556cff62 1-39
+reverse/ExportXrefs.java
+  s_25553acd1d98ab::t_2f56780a2fe4c5 1-35
+reverse/SmartMowerPlusV3.0.7.xrefs.txt
+  s_25553acd1d98ab::t_92c2f080356db7 1-276
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "bc350e4a7edfbc03db566f22f81e27dc4d0445c2",
+  "prompts": {},
+  "sessions": {
+    "s_25553acd1d98ab": {
+      "agent_id": {
+        "tool": "github-copilot-cli",
+        "id": "88b113c8-adb8-4ddc-8d75-e1ea9e0ae56f",
+        "model": "unknown"
+      },
+      "human_author": "Simon Pilepich <simon.pilepich@myob.com>"
+    }
+  }
+}
