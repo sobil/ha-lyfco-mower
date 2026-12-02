@@ -47,8 +47,20 @@ The source tree can build only host-readable inferred behavior:
 
 - `src/wheel_mixer.cpp`
 - `src/state_machine_inferred.cpp`
+- `src/uart_frame.cpp`
 - `tests/wheel_mixer_test.cpp`
 - `tests/state_machine_inferred_test.cpp`
+- `tests/uart_frame_test.cpp`
 
 These host-only tests are not firmware modules and do not prove binary
 compatibility.
+
+Run `make test` from this directory. The UART host model answers only an
+empty-body, checksum-valid `V` query. Its `307` reply is based on the candidate
+image's [version branch](../src/fun_0800a630.cpp#L711), not a claim about the
+installed mower's version. It opens no serial port and has no hardware outputs.
+
+The board photo shows harness placement, not MCU pin assignments or electrical
+behavior. Before an on-target build can be evaluated, the board net mapping,
+reset output levels, and independent stop, lift, and tilt behavior need
+verification. Do not infer those from wire color or connector position.

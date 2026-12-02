@@ -1,9 +1,17 @@
 #pragma once
-#include <cstddef>
-#include <cstdint>
 
-// Ghidra pseudo-types. These are not original firmware headers.
-using undefined1 = std::uint8_t;
-using undefined2 = std::uint16_t;
-using undefined4 = std::uint32_t;
-using undefined8 = std::uint64_t;
+// Ghidra pseudo-type aliases used by the decompiler output in
+// src/fun_<address>.cpp. Declared only for readability, not for
+// compilation. See docs/BUILD.md.
+
+#include <stdint.h>
+
+typedef uint8_t undefined1;
+typedef uint16_t undefined2;
+typedef uint32_t undefined4;
+typedef uint64_t undefined8;
+typedef uint8_t undefined;
+typedef uint8_t byte;
+typedef unsigned int uint;
+typedef uint16_t ushort;
+typedef void code;

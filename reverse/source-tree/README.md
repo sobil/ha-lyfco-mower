@@ -5,6 +5,9 @@ not original source code and not a buildable firmware replacement.
 
 See `docs/BUILD.md` before using any file.
 
+The separate [STM32duino bench sketch](../arduino/README.md) implements the
+version query without compiling these analysis fragments.
+
 ## State selector locations
 
 See [docs/STATE_SELECTOR.md](docs/STATE_SELECTOR.md) for the exact pseudo-C
@@ -18,6 +21,9 @@ host-readable reconstructions:
 - `include/wheel_mixer.hpp`
 - `src/wheel_mixer.cpp`
 - `tests/wheel_mixer_test.cpp`
+- `include/uart_frame.hpp`
+- `src/uart_frame.cpp`
+- `tests/uart_frame_test.cpp`
 
 They express only the differential wheel mixing found in Ghidra:
 

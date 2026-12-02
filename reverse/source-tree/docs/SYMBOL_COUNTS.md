@@ -1,5 +1,5 @@
 # Symbol counts
 
-- unresolved global symbols: 488
-- unresolved function symbols: 194
-- per-function fragments: 212
+- unresolved global symbols: 649
+- unresolved function symbols: 0
+- per-function fragments: 254

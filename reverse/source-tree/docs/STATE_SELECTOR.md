@@ -26,3 +26,8 @@ The public APK action mapping is:
 | Home | `Y7` |
 | Blade | `Y8` |
 | Stop | `Y0` |
+
+Verified against the from-scratch regenerated export (see
+`docs/PROVENANCE.md`): every branch value above still appears at the same
+address in a completely independent re-decompilation of the firmware
+binary.
