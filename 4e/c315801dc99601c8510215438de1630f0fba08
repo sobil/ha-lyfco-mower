@@ -1,0 +1,59 @@
+reverse/source-tree/docs/PROVENANCE.md
+  s_4f5f2801d7838d::t_cfcd2ff0290fba 3-27
+reverse/source-tree/include/firmware_globals.hpp
+  s_4f5f2801d7838d::t_aa9c897e74188d 2-6,9-657
+reverse/source-tree/CMakeLists.txt
+  s_4f5f2801d7838d::t_aee08dc1e09eac 19-24
+  s_4f5f2801d7838d::t_880f405d3c6a7e 5-7,25-28
+reverse/source-tree/include/firmware_types.hpp
+  s_4f5f2801d7838d::t_6ec60c1bc67574 3-17
+reverse/source-tree/include/firmware_functions.hpp
+  s_4f5f2801d7838d::t_aa9c897e74188d 2-5
+reverse/source-tree/include/uart_frame.hpp
+  s_4f5f2801d7838d::t_880f405d3c6a7e 35-36
+  s_4f5f2801d7838d::t_aee08dc1e09eac 1-34,37
+reverse/source-tree/src/uart_frame.cpp
+  s_4f5f2801d7838d::t_aee08dc1e09eac 1-2,4-68,70-116,118-129,139-141
+  s_4f5f2801d7838d::t_880f405d3c6a7e 3,130-138
+  s_4f5f2801d7838d::t_f2b4dc8262adb5 69,117
+reverse/source-tree/docs/SYMBOL_COUNTS.md
+  s_4f5f2801d7838d::t_fe84b88e0e194c 3-5
+reverse/source-tree/tests/uart_frame_test.cpp
+  s_4f5f2801d7838d::t_f2b4dc8262adb5 26-34,37
+  s_4f5f2801d7838d::t_880f405d3c6a7e 9,39-40,42-44
+  s_4f5f2801d7838d::t_04bbbbaedd25f0 41
+  s_4f5f2801d7838d::t_aee08dc1e09eac 1-8,10-25,36,45-46
+  s_4f5f2801d7838d::t_2e44d77bfb4f0a 35,38
+reverse/source-tree/Makefile
+  s_4f5f2801d7838d::t_aee08dc1e09eac 1-32
+reverse/source-tree/docs/BUILD.md
+  s_4f5f2801d7838d::t_880f405d3c6a7e 57-66
+  s_4f5f2801d7838d::t_aee08dc1e09eac 50,53
+reverse/SmartMowerPlusV3.0.7.callgraph.txt
+  s_4f5f2801d7838d::t_adb1dfd5d278b0 1,6-8,10-12,14-18,20,28,30,55,57,66,72,75,79,87,89,91,93,128,145
+reverse/source-tree/docs/FUNCTION_INDEX.md
+  s_4f5f2801d7838d::t_5e6db74aee48fc 6-7,20,72-79,81-84,86-88,97-98,113-114,124,208-212,216-225,236,239-240,243
+reverse/source-tree/README.md
+  s_4f5f2801d7838d::t_aee08dc1e09eac 24-26
+  s_4f5f2801d7838d::t_95efde15810f4a 8-10
+reverse/SmartMowerPlusV3.0.7.xrefs.txt
+  s_4f5f2801d7838d::t_adb1dfd5d278b0 1-25,29-39,43-55,61-83,85,88,90,98-100,106-186,201-222,230-239,259-263,285,287,362,365,368,371-373,378,380,382
+reverse/source-tree/docs/STATE_SELECTOR.md
+  s_4f5f2801d7838d::t_32350a5a9d9d88 29-33
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "4ec315801dc99601c8510215438de1630f0fba08",
+  "prompts": {},
+  "sessions": {
+    "s_4f5f2801d7838d": {
+      "agent_id": {
+        "tool": "github-copilot-cli",
+        "id": "a49e7a58-dd55-41a9-b1d4-e22548901321",
+        "model": "unknown"
+      },
+      "human_author": "Simon Pilepich <simon.pilepich@myob.com>"
+    }
+  }
+}
