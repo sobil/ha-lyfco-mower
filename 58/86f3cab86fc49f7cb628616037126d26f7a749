@@ -1,0 +1,266 @@
+reverse/arduino/SmartMowerBench/src/manual_drive.cpp
+  s_4f5f2801d7838d::t_0b2afec58d9a38 1-73
+reverse/scripts/resolve_dat_symbols.py
+  s_4f5f2801d7838d::t_5d4f9985d77330 1-127
+reverse/arduino/SmartMowerBench/src/boundary_filter.h
+  s_4f5f2801d7838d::t_1591a9038f31d7 1-46
+reverse/arduino/tests/dock_approach_test.cpp
+  s_4f5f2801d7838d::t_a4eb34ab3491da 19-56
+  s_4f5f2801d7838d::t_986102465b9a4a 65-66,79-80,93-94,108,110,115,129,132,147-148,165-166,181-182,197-198
+  s_4f5f2801d7838d::t_c972e2a13ac6ef 85,91
+  s_4f5f2801d7838d::t_b5df447b1ba979 1-18,57-64,67-78,81-84,86-90,92,95-107,109,111-114,116-128,130-131,133-146,149-164,167-180,183-196,199-204
+reverse/arduino/SmartMowerBench/src/uart_protocol.cpp
+  s_4f5f2801d7838d::t_8d4815ffc4814c 1-3,16-48,50-53,55-73,84-85,97-99,102,104,106-109,115-116,118,120-147,149-153
+  s_4f5f2801d7838d::t_0a6184a686c9eb 4-15
+  s_4f5f2801d7838d::t_24b6ea40bbc8d0 74-83,86-96,100-101,103,105,110-114,117,119
+  s_4f5f2801d7838d::t_1d90624eea7d19 49,54,148
+reverse/arduino/SmartMowerBench/src/boundary_wire_input.cpp
+  s_4f5f2801d7838d::t_9d860f412fcbe1 1-30
+reverse/arduino/SmartMowerBench/src/blade_output.cpp
+  s_4f5f2801d7838d::t_2acd891e9c3422 18
+  s_4f5f2801d7838d::t_cdf64f425ba842 19,21-31,33-34
+  s_4f5f2801d7838d::t_48b13b9e77b2e2 1-17,20,32,35-42
+reverse/arduino/SmartMowerBench/src/wheel_mixer.h
+  s_4f5f2801d7838d::t_1ffc377d7a6de5 1-26
+reverse/arduino/SmartMowerBench/src/home_bump_recovery.cpp
+  s_4f5f2801d7838d::t_88acd083028652 1-58,60-66,79-83,85-91,94-101,103-114,116-120,122-140,142-154,156-173,175-197,200-228,230-255
+  s_4f5f2801d7838d::t_7651905665b5b7 59,67-68,70-71,76,84,92-93,102,115,121,141,155,174,198-199,229
+  s_4f5f2801d7838d::t_31947df3a4a17d 69,72-75,77-78
+reverse/arduino/SmartMowerBench/src/mower_status.cpp
+  s_4f5f2801d7838d::t_d73c657f140194 1-155
+reverse/arduino/tests/manual_drive_test.cpp
+  s_4f5f2801d7838d::t_87081e4b0bb97b 1-98
+reverse/arduino/SmartMowerBench/src/wheel_mixer.cpp
+  s_4f5f2801d7838d::t_194d447ab3b40d 1-32
+reverse/arduino/SmartMowerBench/src/boundary_wire_input.h
+  s_4f5f2801d7838d::t_633bc99c98a1cb 1-32
+reverse/arduino/tests/command_dispatch_test.cpp
+  s_4f5f2801d7838d::t_75e939f7b207c1 1-144
+reverse/arduino/tests/automatic_sequencer_test.cpp
+  s_4f5f2801d7838d::t_14c3a851574405 1-170
+reverse/arduino/tests/bump_sequencer_test.cpp
+  s_4f5f2801d7838d::t_77d9e66d2d743a 95
+  s_4f5f2801d7838d::t_27ecf9c71e89be 34-37,45,50,62,69-78,81
+  s_4f5f2801d7838d::t_5e7efd351a930e 1-33,38-44,46-49,51-61,63-68,79-80,82-94,96-164
+reverse/arduino/SmartMowerBench/src/bump_switch_input.cpp
+  s_4f5f2801d7838d::t_b3ea74c8c029cb 1-40
+reverse/arduino/tests/bump_debounce_test.cpp
+  s_4f5f2801d7838d::t_56a49a4c116454 1-104
+reverse/arduino/tests/mower_status_test.cpp
+  s_4f5f2801d7838d::t_9f084a14018f33 35
+  s_4f5f2801d7838d::t_6db6fb105fbc8c 81
+  s_4f5f2801d7838d::t_5e8d37742fb082 96-97
+  s_4f5f2801d7838d::t_5023c829c387a5 1-34,36-80,82-95,98-118
+reverse/arduino/tests/boundary_filter_test.cpp
+  s_4f5f2801d7838d::t_d4356a962f8c5f 1-42
+reverse/STM32_DRIVER_PIN_INFERENCE.md
+  s_4f5f2801d7838d::t_9547105b4afbce 473-476,492-503,506-528
+  s_4f5f2801d7838d::t_85463007ea3a00 1004-1008
+  s_4f5f2801d7838d::t_e2a934af73e706 1009
+  s_4f5f2801d7838d::t_b7caff32d5bb1f 617-620,622-649
+  s_4f5f2801d7838d::t_51652504be17f1 199-204,206-246,254,279
+  s_4f5f2801d7838d::t_cedab115292e80 346-349,926-945,947-956
+  s_4f5f2801d7838d::t_efe543aa4ddc42 569-573,578-616,621,650-666,687-704,718-746,752,894-896,906-908
+  s_4f5f2801d7838d::t_58a60bb4df6de3 369-420,422-472,477-491,504-505,529-535,568
+  s_4f5f2801d7838d::t_cab66e52ef9401 747-751,753-787,885,889-893
+  s_4f5f2801d7838d::t_d514e34c4c9acb 247-253,255-278,280-309
+  s_4f5f2801d7838d::t_c3ee53335b5b28 788-884
+  s_4f5f2801d7838d::t_652ccfb1cbafdf 897-905,959-962,965-966
+  s_4f5f2801d7838d::t_28a5b818fadc1a 916-924
+  s_4f5f2801d7838d::t_c3cc33f52bb9fa 925
+  s_4f5f2801d7838d::t_b669405310f2f8 946
+  s_4f5f2801d7838d::t_e16caaee3dfb6a 964,967-968,987-990,999-1000
+  s_4f5f2801d7838d::t_b63d46b8e5d910 667-686
+  s_4f5f2801d7838d::t_7d9127a5b5731a 973-983,991-998,1001-1003
+  s_4f5f2801d7838d::t_a2dbc983965854 909-915,957-958
+  s_4f5f2801d7838d::t_b717e13096dffa 557-564
+  s_4f5f2801d7838d::t_0b4fede281ecf7 1-99,311-342,886-888,963,969-972,1010
+  s_4f5f2801d7838d::t_6538399afed249 100-198,205,310,351-367
+  s_4f5f2801d7838d::t_7347eff9a6968a 343-345,350,368
+  s_4f5f2801d7838d::t_40e5ec6c259f6f 421
+  s_4f5f2801d7838d::t_cc6f2e5532b6f9 536-556,565-567,574-577
+  s_4f5f2801d7838d::t_1baab119bc916e 705-717
+  s_4f5f2801d7838d::t_368ec1a874bd92 984-986
+reverse/arduino/tests/wheel_mixer_test.cpp
+  s_4f5f2801d7838d::t_65846fbce7bc26 1-36
+reverse/arduino/SmartMowerBench/src/bump_sequencer.h
+  s_4f5f2801d7838d::t_cf7f1e514b5a8a 79-82
+  s_4f5f2801d7838d::t_110d17bfcf45dc 49-55
+  s_4f5f2801d7838d::t_b4d786c5be9c72 30
+  s_4f5f2801d7838d::t_18711d64c8f613 1-7,12-29,31-35,47-48,56-78,83-92
+  s_4f5f2801d7838d::t_036202da23c214 8-11
+  s_4f5f2801d7838d::t_56e51b6ef8eeb6 36-46
+reverse/arduino/SmartMowerBench/src/bump_debounce.h
+  s_4f5f2801d7838d::t_c69a73a5a84c25 1-54
+reverse/arduino/tests/uart_protocol_test.cpp
+  s_4f5f2801d7838d::t_a26cfec6e11730 1-95
+reverse/arduino/tests/mower_state_test.cpp
+  s_4f5f2801d7838d::t_b2f3ae589871e4 1-23,25-28,31-35,39-42,47-50,60,66-90,120-122,126-137,228-229
+  s_4f5f2801d7838d::t_6956af6781aa20 24,29-30,36-38,43,51-55,61-65
+  s_4f5f2801d7838d::t_af15c6f44f7eb7 138-176
+  s_4f5f2801d7838d::t_75f29e8080c852 101-117
+  s_4f5f2801d7838d::t_f40a8019ee2098 118-119,123-125
+  s_4f5f2801d7838d::t_2a1eb1fbb13aae 91-100
+  s_4f5f2801d7838d::t_bda9bb7fb2fc05 44-46,56-59
+  s_4f5f2801d7838d::t_9cd2c4f1eaa617 193
+  s_4f5f2801d7838d::t_c50b09e3ee46d2 177-179,185-187,189,192,222,224
+  s_4f5f2801d7838d::t_2a1107dd7804fd 180-184,188,195-198,204-205,207,219,225-227
+  s_4f5f2801d7838d::t_84682b1b56e659 190-191,194,199-203,206,208-218,220-221,223
+reverse/arduino/SmartMowerBench/src/manual_drive.h
+  s_4f5f2801d7838d::t_45021fdb7eae52 1-75
+reverse/arduino/SmartMowerBench/src/command_dispatch.h
+  s_4f5f2801d7838d::t_06683901b89750 1-38
+reverse/arduino/SmartMowerBench/src/mower_status.h
+  s_4f5f2801d7838d::t_5ed9f3edc31a26 1-79
+reverse/arduino/SmartMowerBench/src/bump_debounce.cpp
+  s_4f5f2801d7838d::t_385346bbe2e6e6 1-40
+reverse/arduino/SmartMowerBench/src/home_bump_recovery.h
+  s_4f5f2801d7838d::t_b41a07eee240d3 1-71,75-76,81-105,108-122
+  s_4f5f2801d7838d::t_372d290d0674ca 77-80
+  s_4f5f2801d7838d::t_64ff0a52b64244 72-74
+  s_4f5f2801d7838d::t_9044253724cca4 106-107
+reverse/arduino/SmartMowerBench/src/wheel_ramp.cpp
+  s_4f5f2801d7838d::t_03acd0b387caa5 49-69
+  s_4f5f2801d7838d::t_26535343610b6d 1-48,70-93
+reverse/arduino/tests/home_bump_recovery_test.cpp
+  s_4f5f2801d7838d::t_8358657aa37099 108
+  s_4f5f2801d7838d::t_b8d2ad9c9bb397 182-183
+  s_4f5f2801d7838d::t_8035f26275ee67 1-107,109-131,133-134,136,138-161,166-168,170-174,185-232
+  s_4f5f2801d7838d::t_aad5222a6757c9 132,135,137
+  s_4f5f2801d7838d::t_9c2bf935b17ceb 162-165,169,175-181,184
+reverse/scripts/scan_bl_targets.py
+  s_4f5f2801d7838d::t_dd031151016df6 1-125
+reverse/arduino/SmartMowerBench/SmartMowerBench.ino
+  s_4f5f2801d7838d::t_65bc0bb8b71202 3,26
+  s_4f5f2801d7838d::t_fa527986d47bab 7,25,44,59-60,100-103
+  s_4f5f2801d7838d::t_9249cda1debfd3 79-80
+  s_4f5f2801d7838d::t_4b1b583b64d76e 5
+  s_4f5f2801d7838d::t_5fa802ff35abbc 114-115
+  s_4f5f2801d7838d::t_20afba21c8b45e 71,76,78
+  s_4f5f2801d7838d::t_f0ed63ee668f93 47,61-68,70,74-75
+  s_4f5f2801d7838d::t_4880555ca6eb58 84,99
+  s_4f5f2801d7838d::t_d654f229154645 46,69,72-73,81-83,85-86
+  s_4f5f2801d7838d::t_0d06cdcde823d0 45
+  s_4f5f2801d7838d::t_bcb8f41aacbbb1 97-98,113
+  s_4f5f2801d7838d::t_02c0f33b3de009 77
+  s_4f5f2801d7838d::t_3a9c8511aabeb5 4
+  s_4f5f2801d7838d::t_b48e82355af549 6,8-9,22-24,36,38-39,53-54,56-57
+  s_4f5f2801d7838d::t_95efde15810f4a 1-2,10,20-21,35,40-42,48-50,55,58,104,116
+  s_4f5f2801d7838d::t_562fa95767866b 28-34,87-96,105-112
+  s_4f5f2801d7838d::t_ee9919c34e4df0 27
+  s_4f5f2801d7838d::t_257a0fe0e18439 11-19,37,43,51-52
+reverse/arduino/SmartMowerBench/src/automatic_sequencer.cpp
+  s_4f5f2801d7838d::t_fdfdf76d16aba2 1-134
+reverse/arduino/SmartMowerBench/src/mower_state.cpp
+  s_4f5f2801d7838d::t_9101a2fc1a07d6 105,107-123,125-126,141,143,145-146
+  s_4f5f2801d7838d::t_bb837a150f4990 23,28,31-33,35,38,40
+  s_4f5f2801d7838d::t_c38b9bb819097e 102-104,142
+  s_4f5f2801d7838d::t_ddf3a5b6855944 1-22,24-27,29-30,34,36-37,39,41-42,48-49,52,54-55,57,59-60,62,69-72,93-94,147
+  s_4f5f2801d7838d::t_839f7423ddf017 63-68
+  s_4f5f2801d7838d::t_030729df34e681 106,124,127-140,144
+  s_4f5f2801d7838d::t_76ee96554f4008 95-101
+  s_4f5f2801d7838d::t_c3e656269bbc14 53,56,58,61
+  s_4f5f2801d7838d::t_d0fdf728023a36 43-47,51
+  s_4f5f2801d7838d::t_133fd1f3696200 50,73-92
+reverse/arduino/SmartMowerBench/src/blade_output.h
+  s_4f5f2801d7838d::t_2a7d4aface6bda 25-28,30-51,65-86
+  s_4f5f2801d7838d::t_bc44476551b072 1-24,57-64,87-89
+  s_4f5f2801d7838d::t_b965ff79378b85 29,52-56
+reverse/arduino/SmartMowerBench/src/dock_approach.cpp
+  s_4f5f2801d7838d::t_49726e710a9020 48-49,52,66-70
+  s_4f5f2801d7838d::t_7a79eccd3e3f60 1-47,50-51,53-65,71-310,324-435
+  s_4f5f2801d7838d::t_f845bb4f528f6a 311-323
+reverse/arduino/SmartMowerBench/src/home_wire_sequencer.h
+  s_4f5f2801d7838d::t_efe6f2a64bd670 1-45,52-88
+  s_4f5f2801d7838d::t_41c7d8206b385f 46-51
+reverse/arduino/SmartMowerBench/src/command_dispatch.cpp
+  s_4f5f2801d7838d::t_2262053660988e 1-86
+reverse/arduino/SmartMowerBench/src/motor_output.cpp
+  s_4f5f2801d7838d::t_4f3bb4c02cdc9c 1-63
+reverse/arduino/SmartMowerBench/src/dock_approach.h
+  s_4f5f2801d7838d::t_fa06e56e92fff8 152-169
+  s_4f5f2801d7838d::t_ac7f388391a5ed 87-90
+  s_4f5f2801d7838d::t_bc23bb73c3590b 125-128
+  s_4f5f2801d7838d::t_6fec70591b354f 1-86,91-124,129-134,141-151,170-172
+  s_4f5f2801d7838d::t_f3b4c89eb750ea 135
+  s_4f5f2801d7838d::t_170eb31bea5a2b 136-140
+reverse/arduino/SmartMowerBench/src/bump_sequencer.cpp
+  s_4f5f2801d7838d::t_21fed6e04c33c3 106,113
+  s_4f5f2801d7838d::t_b4d786c5be9c72 72,76
+  s_4f5f2801d7838d::t_03b42b8d917749 3-11
+  s_4f5f2801d7838d::t_c5ea5d0bf08ea0 1-2,12-71,73-75,77-105,107-112,114-120
+reverse/arduino/tests/wheel_ramp_test.cpp
+  s_4f5f2801d7838d::t_b76045ce48022c 40-43,48
+  s_4f5f2801d7838d::t_88ec30f8defa5e 78-107
+  s_4f5f2801d7838d::t_9b33ab1521550d 1-39,44-47,49-77,108-109
+reverse/arduino/SmartMowerBench/src/automatic_sequencer.h
+  s_4f5f2801d7838d::t_491020157be846 1-36,48-89
+  s_4f5f2801d7838d::t_07ad0235d23ff0 37-47
+reverse/arduino/SmartMowerBench/src/wheel_ramp.h
+  s_4f5f2801d7838d::t_b9a3495c6808e1 1-71,89-102
+  s_4f5f2801d7838d::t_c2824622d816e0 72-88
+reverse/arduino/SmartMowerBench/src/home_wire_sequencer.cpp
+  s_4f5f2801d7838d::t_28cdd07a41ccb9 1-130
+reverse/arduino/README.md
+  s_4f5f2801d7838d::t_4acd0fd06f7ff1 85,93-95
+  s_4f5f2801d7838d::t_d8f113898cc582 124-125,164-165,168-172,177
+  s_4f5f2801d7838d::t_c0bf3ce315b819 21-23,33,69
+  s_4f5f2801d7838d::t_8f2dff1ffefd91 59,86-91,97-101
+  s_4f5f2801d7838d::t_fe35b8dac5b45e 1-5,16-20,24-32,70-84,92,96,102-119,126-129,135,146-153,156-161
+  s_4f5f2801d7838d::t_8941f46fa285c0 6-15
+  s_4f5f2801d7838d::t_468139b5ab5bc5 46-47
+  s_4f5f2801d7838d::t_b3524789e72e51 48-58,63-66
+  s_4f5f2801d7838d::t_fa5b446fba9229 34-45,67-68
+  s_4f5f2801d7838d::t_e636d481abc7bf 60-62
+  s_4f5f2801d7838d::t_64b0727a1edf48 130,154,162
+  s_4f5f2801d7838d::t_1a87883f2ad998 131-134,155,163
+  s_4f5f2801d7838d::t_74f5a87378abd6 120-123,136-145,166-167,173-176
+reverse/arduino/tests/home_wire_sequencer_test.cpp
+  s_4f5f2801d7838d::t_8fb2278394b3c1 88,103
+  s_4f5f2801d7838d::t_d2380c1a6a4563 63,66,68
+  s_4f5f2801d7838d::t_1ffc11067bcb99 1-30,32-46,48-62,64-65,67,69-87,89-102,104-172
+  s_4f5f2801d7838d::t_39dc2cfbc8da4f 31,47
+reverse/arduino/SmartMowerBench/src/uart_protocol.h
+  s_4f5f2801d7838d::t_b85de2559a1737 1-53
+reverse/arduino/SmartMowerBench/src/motor_output.h
+  s_4f5f2801d7838d::t_ede0c28b932b5e 20-26,28-39
+  s_4f5f2801d7838d::t_d22e187c4c43c9 1-19,27,40-56
+reverse/arduino/SmartMowerBench/src/bump_switch_input.h
+  s_4f5f2801d7838d::t_5c068b8e6f054d 1-29
+reverse/arduino/SmartMowerBench/src/mower_state.h
+  s_4f5f2801d7838d::t_345f6fde169ca4 8-9,24
+  s_4f5f2801d7838d::t_da6e63771df1d8 144-153
+  s_4f5f2801d7838d::t_99da4a79ac8298 109,113,116-124,134-138,154
+  s_4f5f2801d7838d::t_d4ce3a3ad1ac1b 72,79
+  s_4f5f2801d7838d::t_76b2c99302a498 105-108
+  s_4f5f2801d7838d::t_fd26684973f072 32
+  s_4f5f2801d7838d::t_809a3c4f5fbaa2 10-23
+  s_4f5f2801d7838d::t_37003d07c25e54 27-29,60,68-70,86-103
+  s_4f5f2801d7838d::t_347553c7154f0b 1-7,25-26,33-47,52-59,81-85,104,155
+  s_4f5f2801d7838d::t_061ee7243d016f 48
+  s_4f5f2801d7838d::t_77838e35988a69 73-78,80
+  s_4f5f2801d7838d::t_06fc9a6305d76c 31
+  s_4f5f2801d7838d::t_ab16a1bac5cf19 61-67,71
+  s_4f5f2801d7838d::t_9daf3023821945 110-112,125-133,139-143
+  s_4f5f2801d7838d::t_0f71cb23028c21 114-115
+  s_4f5f2801d7838d::t_a7a5244e0903fd 30
+  s_4f5f2801d7838d::t_6e9d396d1bc00e 49-51
+reverse/arduino/SmartMowerBench/src/boundary_filter.cpp
+  s_4f5f2801d7838d::t_7b410a119a713e 1-13
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "5886f3cab86fc49f7cb628616037126d26f7a749",
+  "prompts": {},
+  "sessions": {
+    "s_4f5f2801d7838d": {
+      "agent_id": {
+        "tool": "github-copilot-cli",
+        "id": "a49e7a58-dd55-41a9-b1d4-e22548901321",
+        "model": "unknown"
+      },
+      "human_author": "Simon Pilepich <simon.pilepich@myob.com>"
+    }
+  }
+}
